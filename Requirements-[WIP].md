@@ -8,13 +8,11 @@ This similar solution can also be applied to non-university club contexts, for e
 
 # Related Applications
 
-- [Engage](https://auckland.campuslabs.com/engage/)
-- [QPay](https://clubs.getqpay.com/?tab=memberships&s=3779) (UCOC example)
+- [CSESoc](https://auckland.campuslabs.com/engage/)
+- [Monash Coding](https://clubs.getqpay.com/?tab=memberships&s=3779) (UCOC example)
 
 # Requirements
-
-[Feature Dump](https://docs.google.com/document/d/1tjLCCtKuQ-q_XtsrvV3MZ0PHhhcY4cugNAJavyq7GXQ/edit)
-![User Tree](https://github.com/UOA-CS732-SE750-Students-2024/project-group-blue-cows/assets/121474948/6e4fe353-5e27-4900-8c10-4cf0b505eba9)
+[Feature Dump]()
 
 ## MVP (must-have)
 * `website`: the app is a functional website

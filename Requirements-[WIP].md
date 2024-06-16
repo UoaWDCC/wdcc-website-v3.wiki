@@ -8,8 +8,9 @@ Prior to the initialisation of this repository, the last update to the WDCC Webs
 
 # Related Applications
 
-- [CSESoc](https://auckland.campuslabs.com/engage/)
-- [Monash Coding](https://clubs.getqpay.com/?tab=memberships&s=3779) (UCOC example)
+- [CSESoc](https://www.csesoc.unsw.edu.au/)
+- [Monash Assoc. of Coding](https://www.monashcoding.com/)
+- [
 
 # Requirements
 [Feature Dump]()

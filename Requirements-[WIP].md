@@ -1,10 +1,10 @@
 # Motivation
 
-There are over 200 clubs at the University of Auckland, yet limited useful club admin applications.
+The _Web Development_ & Consulting Club would be remiss to exist without its own website...
 
-Each year, students spend lots of time searching for, registering, and paying for clubs, while club executives have to handle most administrative work around registrations and payments manually. Each club has their own process. This process is highly inefficient and tedious for everyone. It would be nice to have a single, central, automated source of truth across all clubs for club execs and members.
+This website's purpose is to publicly showcase WDCC's unique offerings and its value to both home universities and the community at large.
 
-This similar solution can also be applied to non-university club contexts, for example, an organisation or company with social/interest groups.
+Prior to the initialisation of this repository, the last update to the WDCC Website occurred in 2021. This iteration is built with a unique tech stack, but provides administrative maintenance through an integrated Content Management System.
 
 # Related Applications
 

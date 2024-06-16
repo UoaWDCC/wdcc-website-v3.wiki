@@ -14,9 +14,6 @@ This similar solution can also be applied to non-university club contexts, for e
 # Requirements
 
 [Feature Dump](https://docs.google.com/document/d/1tjLCCtKuQ-q_XtsrvV3MZ0PHhhcY4cugNAJavyq7GXQ/edit)
-
-Note: Account creation and (club) sign-up are different. Accounts are global across the app. Membership and admin is per-club.
-
 ![User Tree](https://github.com/UOA-CS732-SE750-Students-2024/project-group-blue-cows/assets/121474948/6e4fe353-5e27-4900-8c10-4cf0b505eba9)
 
 ## MVP (must-have)

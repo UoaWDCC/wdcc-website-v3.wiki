@@ -7,11 +7,15 @@ This website's purpose is to publicly showcase WDCC's unique offerings and its v
 Prior to the initialisation of this repository, the last update to the WDCC Website occurred in 2021. This iteration is built with a unique tech stack, and provides administrative ease-of-maintenance through an integrated Content Management System.
 
 # Related Applications
-
+## University Tech Clubs/Societies
+### Australian University Societies
 - [CSESoc](https://www.csesoc.unsw.edu.au/) (UNSW, Sydney, NSW)
 - [Monash Assoc. of Coding](https://www.monashcoding.com/) (Monash University, Melbourne, VIC)
 - [CISSA](https://cissa.org.au/) (UniMelb, Melbourne, VIC)
-
+### NZ University Societies
+- [SESA UoA](https://sesa.org.nz/)
+- [DEVS UoA](https://www.devs.org.nz/)
+- [CSEA AUT](https://csea.co.nz/)
 # Requirements
 [Feature Dump]()
 

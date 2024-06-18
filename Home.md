@@ -8,7 +8,7 @@ The development team involved in the creation of this application, emulating the
 * **Project Manager:** Tristan Mona (Co-President)
 * **Tech Lead:** Alex McLeod (Tech Director)
 * **Developer/Chief Designer:** Jason Huang (Tech Executive)
-* **Developer/Cow Handler* **: Naren Rohan (Projects Director)
+* **Developer/Cow Handler***: Naren Rohan (Projects Director)
 * **Developer:** Selin Akkaya (Marketing Director)
 * **Developer:** Vishva Dave (Co-President)
 * **Developer:** Dhruv Joshi (Projects/Tech Executive)

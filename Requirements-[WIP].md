@@ -4,7 +4,7 @@ The _Web Development_ & Consulting Club would be remiss to exist without its own
 
 This website's purpose is to publicly showcase WDCC's unique offerings and its value to both home universities and the community at large.
 
-Prior to the initialisation of this repository, the last update to the WDCC Website occurred in 2021. This iteration is built with a unique tech stack, and provides administrative ease-of-maintenance through an integrated Content Management System.
+Prior to the initialisation of this repository, the last update to the WDCC Website occurred in 2021. This iteration is built with a unique tech stack and provides administrative ease of maintenance through an integrated [Strapi](https://docs.strapi.io/) Content Management System.
 
 # Related Applications
 ## University Tech Clubs/Societies
@@ -13,10 +13,14 @@ Prior to the initialisation of this repository, the last update to the WDCC Webs
 - [Monash Assoc. of Coding](https://www.monashcoding.com/) (Monash University, Melbourne, VIC)
 - [CISSA](https://cissa.org.au/) (UniMelb, Melbourne, VIC)
 - [SYNCS](https://syncs.org.au/) (USYD, Sydney, NSW)
+- [UMCPC](https://umcpc.club/) (UniMelb, Melbourne, VIC)
 ### NZ University Societies
 - [SESA UoA](https://sesa.org.nz/) (University of Auckland)
 - [DEVS UoA](https://www.devs.org.nz/) (University of Auckland)
 - [CSEA AUT](https://csea.co.nz/) (Auckland University of Technology)
+- [CompSoc UoC](https://compsoc.org.nz/) (University of Canterbury)
+- [OCSS UoO](https://ocss.nz/) (University of Otago)
+
 # Requirements
 [Feature Dump]()
 

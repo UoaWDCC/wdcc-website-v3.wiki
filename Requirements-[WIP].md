@@ -12,10 +12,11 @@ Prior to the initialisation of this repository, the last update to the WDCC Webs
 - [CSESoc](https://www.csesoc.unsw.edu.au/) (UNSW, Sydney, NSW)
 - [Monash Assoc. of Coding](https://www.monashcoding.com/) (Monash University, Melbourne, VIC)
 - [CISSA](https://cissa.org.au/) (UniMelb, Melbourne, VIC)
+- [SYNCS](https://syncs.org.au/) (USYD, Sydney, NSW)
 ### NZ University Societies
-- [SESA UoA](https://sesa.org.nz/)
-- [DEVS UoA](https://www.devs.org.nz/)
-- [CSEA AUT](https://csea.co.nz/)
+- [SESA UoA](https://sesa.org.nz/) (University of Auckland)
+- [DEVS UoA](https://www.devs.org.nz/) (University of Auckland)
+- [CSEA AUT](https://csea.co.nz/) (Auckland University of Technology)
 # Requirements
 [Feature Dump]()
 

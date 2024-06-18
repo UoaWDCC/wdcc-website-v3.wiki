@@ -1,10 +1,10 @@
 # Sprint Lifecycle (Weekly) [PROPOSED]
-1. `Fri`: Pick up tickets, propose a solution
-1. `Sat-Tue`: Code
-    1. `Sun`: Evening standup
-    1. `Tue`: PR up by midnight, ping lead +1
-1. `Sat-Tue`: Code
-1. `Thurs`: Review (by midnight)
+1. `Fri`: Meeting - Pick up tickets, propose a solution
+1. `Sat-Tues`: Code
+1. `Tues/Weds': Standup
+1. `Weds-Fri`: Code
+    1. `Thurs`: Review (by midnight)
+1. `Fri`: Next sprint
 
 # Definition of 'Done' [PROPOSED]
 An issue and/or feature is deemed complete when...

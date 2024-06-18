@@ -4,7 +4,7 @@ Welcome to the wdcc-website-v3 wiki!
 This is the repository for the 2024 version of the WDCC Website, the third iteration developed since the organisation's founding in 2019.
 
 # Team
-The development team involved in the creation of this application, emulating the conventions of a typical WDCC Project team, are listed below:
+The development team involved in the creation of this application, emulating the conventions of a typical WDCC Project team (c. 2024), are listed below:
 * **Project Manager:** Tristan Mona (Co-President)
 * **Tech Lead:** Alex McLeod (Tech Director)
 * **Developer/Chief Designer:** Jason Huang (Tech Executive)

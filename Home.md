@@ -19,4 +19,5 @@ The development team involved in the creation of this application, emulating the
 * Developer: Raymond Yang (Education Executive)
 
 _[alphabetically ordered, except for any special titles]_
+
 _*Cow Handler refers to the WDCC Cow Discord Bot, for which Naren maintained_

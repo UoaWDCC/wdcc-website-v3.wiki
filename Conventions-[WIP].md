@@ -1,7 +1,7 @@
 # Sprint Lifecycle (Weekly) [PROPOSED]
 1. `Fri`: Meeting - Pick up tickets, propose a solution
 1. `Sat-Tues`: Code
-1. `Tues/Weds': Standup
+1. `Tues/Weds`: Standup
 1. `Weds-Fri`: Code
     1. `Thurs`: Review (by midnight)
 1. `Fri`: Next sprint

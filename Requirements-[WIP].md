@@ -8,9 +8,9 @@ Prior to the initialisation of this repository, the last update to the WDCC Webs
 
 # Related Applications
 
-- [CSESoc](https://www.csesoc.unsw.edu.au/)
-- [Monash Assoc. of Coding](https://www.monashcoding.com/)
-- [
+- [CSESoc](https://www.csesoc.unsw.edu.au/) (UNSW, Sydney, NSW)
+- [Monash Assoc. of Coding](https://www.monashcoding.com/) (Monash University, Melbourne, VIC)
+- [CISSA](https://cissa.org.au/) (UniMelb, Melbourne, VIC)
 
 # Requirements
 [Feature Dump]()

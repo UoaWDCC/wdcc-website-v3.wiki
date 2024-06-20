@@ -9,6 +9,7 @@
 # Definition of 'Done' [PROPOSED]
 An issue and/or feature is deemed complete when...
 - Solution proposed and approved by team member
+- Mobile and tablet-responsive solution added
 - PR raised and approved by lead + another required reviewer
 - Branch merged into main by creator and deployed
 

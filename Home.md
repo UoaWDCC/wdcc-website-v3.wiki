@@ -6,6 +6,32 @@ This is the repository for the 2024 version of the WDCC Website, the third itera
 
 # Getting Started
 
+1. Clone the repository in your terminal by running
+```bash
+git clone https://github.com/UoaWDCC/wdcc-website-v3
+cd wdcc-website-v3
+```
+2. Install the dependencies for the Strapi CMS
+```bash
+cd strapi
+yarn install
+```
+3. Install the dependencies for the Astro frontend
+```
+cd web
+yarn install
+```
+4. Add the environment variables from the Discord Server environment variables channel
+5. Run the Strapi API
+```
+cd strapi
+yarn run develop
+```
+6. Run the Astro frontend
+```
+cd web
+yarn run dev
+```
 
 # Team
 The development team involved in the creation of this application, emulating the conventions of a typical WDCC Project team (c. 2024), are listed below:

@@ -34,12 +34,16 @@ Prior to the initialisation of this repository, the last update to the WDCC Webs
 - `[about] team`: about page displays the current executive team of WDCC
 - `[events] summary`: events page contains a profile of the events we run
 - `[events] event-card`: each event has its key details shown and a link to further info
-- `[events] event-list`: events are shown in a filterable list.
-- `[event-details] summary`: the page has a visible full description of the event.
-- `[event-details] assets`: details page contains additional resources about the event.
+- `[events] event-list`: events are shown in a filterable list
+- `[event-details] summary`: the page has a visible full description of the event
+- `[event-details] assets`: details page contains additional resources about the event
 - `[projects] project-card`: each project has its key details shown and a link to further info
-- `[projects] project-list`: current projects are shown in a list.
-- `[projects-details] `
+- `[projects] project-list`: current projects are shown in a list
+- `[projects-details] background`: summary of an individual project is displayed
+- `[projects-details] team`: the team most recently developing the individual project is shown
+- `[projects-details] requirements`: the main requirements from the client are shown on the page
+- `[projects-details] testimony`: a team statement from the developers and/or the client is included
+- `[projects-details] gallery`: an image gallery for the website or the teams developers is rendered on the page
 
 ## MVP (must-have)
 - `website`: the app is a functional website

@@ -30,6 +30,16 @@ Prior to the initialisation of this repository, the last update to the WDCC Webs
 - `[home] about-us`: home page tells visitors about WDCC's [value proposition](https://www.helpscout.com/blog/value-proposition-examples/#:~:text=Your%20local%20coffee%20shop%20may,in%20a%20community%2Dfocused%20space.)
 - `[home] events`: home page displays a summary of our upcoming events
 - `[home] projects`: home page displays a featured project section
+- `[about] statement`: about page has an appropriate mission statement
+- `[about] team`: about page displays the current executive team of WDCC
+- `[events] summary`: events page contains a profile of the events we run
+- `[events] event-card`: each event has its key details shown and a link to further info
+- `[events] event-list`: events are shown in a filterable list.
+- `[event-details] summary`: the page has a visible full description of the event.
+- `[event-details] assets`: details page contains additional resources about the event.
+- `[projects] project-card`: each project has its key details shown and a link to further info
+- `[projects] project-list`: current projects are shown in a list.
+- `[projects-details] `
 
 ## MVP (must-have)
 - `website`: the app is a functional website

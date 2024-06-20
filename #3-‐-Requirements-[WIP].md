@@ -45,7 +45,10 @@ Requirements have been converted to GitHub Issues for task-tracking. They have b
 - `[projects-details] team`: the team most recently developing the individual project is shown
 - `[projects-details] requirements`: the main requirements from the client are shown on the page
 - `[projects-details] testimony`: a team statement from the developers and/or the client is included
-- `[projects-details] gallery`: an image gallery for the website or the teams developers is rendered on the page
+- `[projects-details] gallery`: an image gallery for the app and its developers/clients is rendered on the page
+- `[blog] article-card`: each article has its key details shown and a link to further info
+- `[blog] article-list`: posted articles are shown in a list
+- `[blog] article-search`: posted articles can be browsed through
 
 ## MVP (must-have)
 - `website`: the app is a functional website

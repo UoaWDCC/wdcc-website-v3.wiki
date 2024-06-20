@@ -2,7 +2,7 @@
 
 The _Web Development_ & Consulting Club would be remiss to exist without its own website...
 
-This website's purpose is to publicly showcase WDCC's unique offerings and its value to both home universities and the community at large.
+This website's purpose is to publicly showcase WDCC's unique offerings and its value to home universities, industry sponsors, and the community at large.
 
 Prior to the initialisation of this repository, the last update to the WDCC Website occurred in 2021. This iteration is built with a unique tech stack and provides administrative ease of maintenance through an integrated [Strapi](https://docs.strapi.io/) Content Management System.
 

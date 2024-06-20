@@ -22,17 +22,24 @@ Prior to the initialisation of this repository, the last update to the WDCC Webs
 - [OCSS UoO](https://ocss.nz/) (University of Otago)
 
 # Requirements
-[Feature Dump]()
+**Feature Dump**
+- `navbar`: the website has a navbar that contains all main pages and links
+- `footer`: the website displays a call-to-action and organisation's details at the end of the scroll
+- `home: hero`: home page has an attention-grabbing hero with a call to action
+- `home: sponsors`: home page displays our sponsors of each level
+- `home: about-us`: home page tells visitors about WDCC's [value proposition](https://www.helpscout.com/blog/value-proposition-examples/#:~:text=Your%20local%20coffee%20shop%20may,in%20a%20community%2Dfocused%20space.)
+- `home: events`: home page displays a summary of our upcoming events
+- `home: projects`: home page displays a featured project section
 
 ## MVP (must-have)
-* `website`: the app is a functional website
-* `deployment`: a stable production version of the website is deployed and publicly accessible
+- `website`: the app is a functional website
+- `deployment`: a stable production version of the website is deployed and publicly accessible
 
 ## MVP+ (should-have)
-* `X`: [description]
+- `X`: [description]
 
 ## MLP (could-have)
-* `Y`: [description]
+- `Y`: [description]
 
 ## Stretch (nice-to-have)
-* `Z`: [description]
+- `Z`: [description]

@@ -2,8 +2,8 @@ See this section for a description of the website's repository architecture. Mak
 # Web
 * `Netlify`:
 * `Public`:
-* `src`:
-   *`components`:
+- `src` Contains all routes, including pages  
+    - `/components`:
    *`content`:
    *`interfaces`:
    *`layouts`:

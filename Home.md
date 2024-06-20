@@ -22,7 +22,7 @@ cd web
 yarn install
 ```
 4. Add the environment variables from the Discord Server environment variables channel
-5. Run the Strapi API
+5. Run the Strapi API. This will be available at `http://localhost:1337`, you can then create your account for editing. There may be issues if the Strapi is empty and the frontend expects data, so you can fill it with random information. It is running locally, so it's using the .db file with sqlite to store data and storing files in the upload folder. When it is live it will use a remote database and a remote S3 bucket.
 ```
 cd strapi
 yarn run develop

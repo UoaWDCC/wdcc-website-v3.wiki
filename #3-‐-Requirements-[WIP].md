@@ -22,6 +22,7 @@ Prior to the initialisation of this repository, the last update to the WDCC Webs
 - [OCSS UoO](https://ocss.nz/) (University of Otago)
 
 # Requirements
+Requirements have been converted to GitHub Issues for task-tracking. They have been ordered/prioritized according to the [MoSCoW](https://www.productplan.com/glossary/moscow-prioritization/#:~:text=MoSCoW%20prioritization%2C%20also%20known%20as,will%20not%20have%20right%20now.) prioritisation method.
 **Feature Dump**
 - `navbar`: the website has a navbar that contains all main pages and links
 - `footer`: the website displays a call-to-action and organisation's details at the end of the scroll
@@ -55,5 +56,5 @@ Prior to the initialisation of this repository, the last update to the WDCC Webs
 ## MLP (could-have)
 - `Y`: [description]
 
-## Stretch (nice-to-have)
+## Stretch (would-have)
 - `Z`: [description]

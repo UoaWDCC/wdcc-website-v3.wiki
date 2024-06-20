@@ -8,7 +8,7 @@ See this section for a description of the website's repository architecture. Mak
     - `/interfaces`: interfaces (i.e. object-oriented models)
     - `/layouts`: layouts that render components across multiple pages, such as the header and footer of the website.
     - `/lib`: strapi API connection in the web front-end.
-    - `/pages`: contains the routes for the website. Astro.js uses [file-based routing](https://docs.astro.build/en/guides/routing/), so routes - see your URL - are built automatically according to the repo's file structure. For example, _src/pages/index.astro_ --> `https://wdcc.co.nz/`, and _src/pages/**projects**/index.astro_ --> `https://wdcc.co.nz/projects`
+    - `/pages`: contains the routes for the website. Astro.js uses [file-based routing](https://docs.astro.build/en/guides/routing/), so page URLs are built automatically according to the repo's file structure. For example, _src/pages/index.astro_ --> `https://wdcc.co.nz/`, and _src/pages/**projects**/index.astro_ --> `https://wdcc.co.nz/projects`
 
 # Strapi
 

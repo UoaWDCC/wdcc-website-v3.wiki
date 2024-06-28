@@ -1,19 +1,19 @@
-# Sprint Lifecycle (Weekly) [PROPOSED]
-1. `Fri`: Meeting - Pick up tickets, propose a solution
+# Sprint Lifecycle (Weekly)
+1. `Sat 12pm`: Meeting - Pick up tickets, propose a solution
 1. `Sat-Tues`: Code
-1. `Tues/Weds`: Standup
+1. `Weds 6:30pm`: Standup
 1. `Weds-Fri`: Code
-    1. `Thurs`: Review (by midnight)
-1. `Fri`: Next sprint
+    1. `Fri`: Review (by midnight)
+1. `Sat`: Next sprint
 
-# Definition of 'Done' [PROPOSED]
+# Definition of 'Done'
 An issue and/or feature is deemed complete when...
 - Solution proposed and approved by team member
 - Mobile and tablet-responsive solution added
 - PR raised and approved by lead + another required reviewer
 - Branch merged into main by creator and deployed
 
-# Terminology [PROPOSED]
+# Terminology
 
 ### Issues/PRs
 
@@ -28,7 +28,7 @@ Our PRs follow the default GitHub template.
 - _"How To Review:"_ Instructions for other team members to replicate the implemented functionality.
 - _"Testing:"_ What testing methods have been applied - unit testing, end-to-end testing or manual user testing?
 
-_**Merging a PR:** We use regular merges with the default merge text, merged by the PR author. The purpose of this was to have a clean blame/authority on changes made to specific areas of the code. This process is set to require two reviewers in addition to the contributor opening the PR._
+_**Merging a PR:** We use regular merges with the default merge text, merged by the PR author. The purpose of this is to have a clean blame/authority on changes made to specific areas of the code. This process is set to require two reviewers in addition to the contributor opening the PR._
 _![image](https://github.com/UOA-CS732-SE750-Students-2024/project-group-blue-cows/assets/89010303/1f2738d6-090d-4c42-bf67-ead0221b3cff)_
 
 ### Branches
